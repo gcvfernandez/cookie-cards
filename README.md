@@ -1,11 +1,18 @@
 # Cookie's Cards
 
-One memory of Cookie a day, opened by tapping an NFC tag.
+A collectible-card gift app: tap a printed card with your phone and open one new memory of Cookie each day.
 
-- Each person sets a 3-digit PIN and a name once; the phone then remembers them.
-- Each person gets one random card per day (Manila time), never a duplicate, until every card is found.
-- Photos become cards with a cartoon front and the real photo on the back. Videos become shiny cards with the real video on the back.
-- `/admin` is where memories are uploaded, given a cartoon version and a title by Gemini, reviewed and published.
+Every memory (a photo or a short video) becomes a card. The front is a cartoon version drawn by Gemini, and the back is the real photo or video. Friends and family tap the NFC sticker on a printed card, enter their name and a 3-digit PIN once, and then collect one random card a day until they've found them all. Series 1 has 64.
+
+## How it works
+
+- **Tap to open:** the NFC sticker points to the app. No install and no account, just a name and a 3-digit PIN the phone remembers.
+- **One card a day:** each person gets one random card per day (Manila time), never a duplicate, until the collection is complete.
+- **Two card types:** photos become cards with a cartoon front; videos become shiny cards with the real video on the back.
+- **Admin studio** at `/admin`: upload memories, let Gemini draw the cartoon and suggest a title, review or regenerate, then publish to the pool.
+- **A real printed card:** a two-sided print with the NFC sticker spot, instructions and a 64-box checklist (see Reference materials below).
+
+**Tech:** Node 20 · Express · PostgreSQL · Gemini (image and text) · Railway with a persistent volume for media · NFC (NTAG213/215)
 
 ## Run it on Railway
 
