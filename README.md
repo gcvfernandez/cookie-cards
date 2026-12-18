@@ -2,6 +2,8 @@
 
 A collectible-card gift app: tap a printed card with your phone and open one new memory of Cookie each day.
 
+This is a personal project, made as a gift for family and friends, so everyone can relive memories of Cookie, one card at a time.
+
 Every memory (a photo or a short video) becomes a card. The front is a cartoon version drawn by Gemini, and the back is the real photo or video. Friends and family tap the NFC sticker on a printed card, enter their name and a 3-digit PIN once, and then collect one random card a day until they've found them all. Series 1 has 64.
 
 ## How it works
